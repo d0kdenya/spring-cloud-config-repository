@@ -1,0 +1,3 @@
+app:
+  message: "Hello from DEFAULT configuration"
+  description: "This value was loaded from Spring Cloud Config Server"
